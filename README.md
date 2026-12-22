@@ -74,6 +74,11 @@ python3 tests/test_mensamax.py
 
 Benötigt `beautifulsoup4`. Die Tests laufen gegen bereinigte Beispielseiten und einen nachgebauten Server, nicht gegen MensaMax selbst.
 
+## Unterstützen
+
+Dir gefällt das Projekt? Dann freue ich mich über einen Kaffee:
+[☕ Buy Me a Coffee](https://buymeacoffee.com/cmetka)
+
 ## Lizenz
 
 AGPL-3.0, siehe `LICENSE`.
