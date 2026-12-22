@@ -1,5 +1,7 @@
 # MensaMax Speiseplan für Home Assistant
 
+[<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="60">](https://buymeacoffee.com/cmetka)
+
 Meldet sich mit deinem Konto bei `app.mensamax.de` an und zeigt Speiseplan, Bestellstatus, Kontostand und Kioskkäufe als Sensoren.
 
 Bestellen und Stornieren ist möglich, aber nur für Benutzer, die du freigibst. Ohne Freigabe liest die Integration nur.
@@ -73,11 +75,6 @@ python3 tests/test_mensamax.py
 ```
 
 Benötigt `beautifulsoup4`. Die Tests laufen gegen bereinigte Beispielseiten und einen nachgebauten Server, nicht gegen MensaMax selbst.
-
-## Unterstützen
-
-Dir gefällt das Projekt? Dann freue ich mich über einen Kaffee:
-[☕ Buy Me a Coffee](https://buymeacoffee.com/cmetka)
 
 ## Lizenz
 
